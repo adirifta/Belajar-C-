@@ -1,0 +1,14 @@
+D:\--- Project ---\Belajar-C\BelajarCSharp\bin\Debug\net8.0\BelajarCSharp.exe
+D:\--- Project ---\Belajar-C\BelajarCSharp\bin\Debug\net8.0\BelajarCSharp.deps.json
+D:\--- Project ---\Belajar-C\BelajarCSharp\bin\Debug\net8.0\BelajarCSharp.runtimeconfig.json
+D:\--- Project ---\Belajar-C\BelajarCSharp\bin\Debug\net8.0\BelajarCSharp.dll
+D:\--- Project ---\Belajar-C\BelajarCSharp\bin\Debug\net8.0\BelajarCSharp.pdb
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\BelajarCSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\BelajarCSharp.AssemblyInfoInputs.cache
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\BelajarCSharp.AssemblyInfo.cs
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\BelajarCSharp.csproj.CoreCompileInputs.cache
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\BelajarCSharp.dll
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\refint\BelajarCSharp.dll
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\BelajarCSharp.pdb
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\BelajarCSharp.genruntimeconfig.cache
+D:\--- Project ---\Belajar-C\BelajarCSharp\obj\Debug\net8.0\ref\BelajarCSharp.dll
